@@ -162,14 +162,6 @@ Understanding Java Multithreading
 
 The application processes the topic through its workflow, creates a structured blog plan, generates individual sections, and combines them into a Markdown article.
 
-## Future Improvements
-
-- Complete the integration of evidence assignment so each writing worker receives relevant research sources.
-- Implement citation validation to verify that generated references correspond to retrieved sources.
-- Add rate-limit-aware retries and worker concurrency control to improve API reliability.
-- Introduce LangGraph checkpointing for workflow recovery.
-- Improve section ordering and output validation.
-- Add a user interface for submitting topics and viewing generated blogs.
 
 ## Learning Outcomes
 
@@ -184,6 +176,6 @@ This project provided practical experience with:
 
 ---
 
-**Author:** Your Name
+**Author:** Aditi P Gadgoli
 
 **Technologies:** Python | LangGraph | LangChain | Groq | Tavily | Pydantic
