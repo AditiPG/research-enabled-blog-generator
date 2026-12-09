@@ -1,0 +1,11 @@
+langgraph
+langchain-core
+langchain-groq
+langchain-community
+groq
+tavily-python
+python-dotenv
+pydantic
+requests
+beautifulsoup4
+ipykernel
